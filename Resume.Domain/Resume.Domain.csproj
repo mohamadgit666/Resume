@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ErrorOr" Version="2.0.1" />
+	</ItemGroup>
+
+	
+	<ItemGroup>
+    <Folder Include="Domains\Resume\Enums\" />
+    <Folder Include="Domains\Resume\FactoryParameters\" />
+    <Folder Include="Domains\Resume\Specifications\" />
+  </ItemGroup>
+
+	
+	<ItemGroup>
+	  <ProjectReference Include="..\Resume.Shared.Abstractions\Resume.Shared.Abstractions.csproj" />
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\bin\Release\net7.0\Resume.Infrastructure.Dispatcher.deps.json
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\bin\Release\net7.0\Resume.Infrastructure.Dispatcher.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\bin\Release\net7.0\Resume.Infrastructure.Dispatcher.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\bin\Release\net7.0\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\bin\Release\net7.0\Resume.Shared.Abstractions.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.csproj.AssemblyReference.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.AssemblyInfoInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.AssemblyInfo.cs
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.csproj.CoreCompileInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.csproj.CopyComplete
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\refint\Resume.Infrastructure.Dispatcher.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\Resume.Infrastructure.Dispatcher.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Dispatcher\obj\Release\net7.0\ref\Resume.Infrastructure.Dispatcher.dll

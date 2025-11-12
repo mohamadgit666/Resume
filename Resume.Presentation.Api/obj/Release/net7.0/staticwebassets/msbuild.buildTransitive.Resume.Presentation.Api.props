@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Resume.Presentation.Api.props" />
+</Project>

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "1UxuQyUstMED6skQA468swF2Twe4vJ59cpLmZs+sehl0L+oZR1dkO1+s/NoZYZafbACf5ZjnWrZUQDUEPqs7Xg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Rahimi\\Desktop\\ResumeApp\\Resume\\Resume.Domain\\Resume.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rahimi\\.nuget\\packages\\erroror\\2.0.1\\erroror.2.0.1.nupkg.sha512",
+    "C:\\Users\\Rahimi\\.nuget\\packages\\fluentvalidation\\11.9.2\\fluentvalidation.11.9.2.nupkg.sha512",
+    "C:\\Users\\Rahimi\\.nuget\\packages\\microsoft.extensions.configuration\\7.0.0\\microsoft.extensions.configuration.7.0.0.nupkg.sha512",
+    "C:\\Users\\Rahimi\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\7.0.0\\microsoft.extensions.configuration.abstractions.7.0.0.nupkg.sha512",
+    "C:\\Users\\Rahimi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\Rahimi\\.nuget\\packages\\microsoft.extensions.primitives\\7.0.0\\microsoft.extensions.primitives.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,15 @@
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\bin\Release\net7.0\Resume.Domain.deps.json
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\bin\Release\net7.0\Resume.Domain.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\bin\Release\net7.0\Resume.Domain.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\bin\Release\net7.0\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\bin\Release\net7.0\Resume.Shared.Abstractions.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.csproj.AssemblyReference.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.AssemblyInfoInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.AssemblyInfo.cs
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.csproj.CopyComplete
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\refint\Resume.Domain.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\Resume.Domain.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Domain\obj\Release\net7.0\ref\Resume.Domain.dll

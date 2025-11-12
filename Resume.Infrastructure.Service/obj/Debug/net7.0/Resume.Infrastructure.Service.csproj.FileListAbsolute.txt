@@ -1,0 +1,15 @@
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\bin\Debug\net7.0\Resume.Infrastructure.Service.deps.json
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\bin\Debug\net7.0\Resume.Infrastructure.Service.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\bin\Debug\net7.0\Resume.Infrastructure.Service.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.csproj.AssemblyReference.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.AssemblyInfoInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.AssemblyInfo.cs
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.csproj.CoreCompileInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\refint\Resume.Infrastructure.Service.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\ref\Resume.Infrastructure.Service.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\bin\Debug\net7.0\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\bin\Debug\net7.0\Resume.Shared.Abstractions.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Infrastructure.Service\obj\Debug\net7.0\Resume.Infrastructure.Service.csproj.CopyComplete

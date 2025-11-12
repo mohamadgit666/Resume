@@ -1,0 +1,12 @@
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\bin\Debug\net7.0\Resume.Shared.Abstractions.deps.json
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\bin\Debug\net7.0\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\bin\Debug\net7.0\Resume.Shared.Abstractions.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.csproj.AssemblyReference.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.AssemblyInfoInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.AssemblyInfo.cs
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\refint\Resume.Shared.Abstractions.dll
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\Resume.Shared.Abstractions.pdb
+C:\Users\Rahimi\Desktop\ResumeApp\Resume\Resume.Shared.Abstractions\obj\Debug\net7.0\ref\Resume.Shared.Abstractions.dll
